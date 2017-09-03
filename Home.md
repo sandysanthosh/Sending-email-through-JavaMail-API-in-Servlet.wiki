@@ -1,0 +1,1 @@
+https://www.javatpoint.com/sending-email-through-java-mail-api-in-servlet
